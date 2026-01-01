@@ -1,0 +1,1 @@
+# Ko-p-filialli-biznes-uchun-markazlashgan-hisobot-tizimi
